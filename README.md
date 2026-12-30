@@ -1,22 +1,37 @@
-![GitHub Banner](https://github.com/abhay-yadav01/abhay-yadav01/blob/main/github%20banner.png)
+<!-- ===================== HEADER ===================== -->
 
-<h1 align="center">Abhay M. Yadav</h1>
-<h3 align="center">Backend Developer | ASP.NET Core | Python</h3>
+<div align="center">
 
-<p align="center">
-💼 Junior .NET Backend Developer at CodeArch Tech Studio LLP  
-🚀 Building secure & scalable backend systems  
-📍 Gujarat, India  
+<img src="https://github.com/abhay-yadav01/abhay-yadav01/blob/main/github%20banner.png" width="100%" alt="Abhay Yadav GitHub Banner"/>
+
+---
+
+Hi, I'm Abhay Yadav 👋
+Full Stack .NET Developer | Backend Engineer
+Building secure, scalable and real-world software solutions.
+
+---
+
+<p>
+  <a href="https://github.com/abhay-yadav01">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/abhay-yadav-58b552366">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:abhayyadav19110@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
+📍 Vadodara, Gujarat, India
+</div>
+ 
+ ---
 
----
+## 👨‍💻 About Me
 
-### 👨‍💻 Professional Summary
+- I'm a <b>Full Stack .NET Developer with 1+ year of professional experienc</b>, specializing in building backend systems, RESTful APIs and administrative platforms using <b>C#, ASP.NET Core 8.0, SQL Server and MySQL.</b>
 
-Backend-focused Software Engineer with **hands-on experience in ASP.NET Core and Web APIs**, currently working on **real-world production modules** including authentication, authorization, email workflows, logging, and database automation.
+- Currently working at <b>ScriptMatrix Web Service Pvt. Ltd.</b>, contributing to the development of <b>DrSolar</b>, a real-world solar energy service platform consisting of Customer Applications, Engineer Applications and an Administrative Dashboard.
 
-Strong foundation in **Python** and backend fundamentals, with the ability to quickly adapt to new technologies and production-grade environments. Passionate about **clean architecture, secure systems, and backend engineering**.
-
-Actively seeking opportunities in **mid-level companies, MNCs, and backend-focused teams**.
-
----
+- My professional experience includes designing backend architectures, implementing secure authentication, developing database-driven business workflows and integrating real-time communication systems.
