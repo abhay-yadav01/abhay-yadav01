@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://github.com/abhay-yadav01/abhay-yadav01/blob/main/github%20banner%2002.png" width="100%" alt="Abhay Yadav GitHub Banner"/>
+<img src="https://github.com/abhay-yadav01/abhay-yadav01/blob/main/github%20banner%2001.png" width="100%" alt="Abhay Yadav GitHub Banner"/>
 
 ---
 
